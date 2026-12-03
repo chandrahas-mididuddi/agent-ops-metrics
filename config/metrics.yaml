@@ -1,0 +1,9 @@
+# Metrics settings. Percentiles are nearest-rank on sorted latencies.
+percentiles: [50, 95]
+# Demo cost rates in USD per step call (demo rates only, not real prices).
+step_costs_usd:
+  fetch: 0.0002
+  plan: 0.0015
+  call_model: 0.0120
+  validate: 0.0008
+  store: 0.0003
